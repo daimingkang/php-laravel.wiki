@@ -1,1 +1,1 @@
-Welcome to the php-laravel wiki!
+关于本项目开源问题请联系dmk@ccmknt.com
